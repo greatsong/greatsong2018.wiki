@@ -1,0 +1,13 @@
+Welcome to the greatsong2018 wiki!
+
+[[python 인터랙티브 교재(영문)]](http://interactivepython.org/runestone/static/pythonds/index.html)
+
+[[python 기본 교재(영문)]](https://www.cs.auckland.ac.nz/courses/compsci105s1c/resources/ProblemSolvingwithAlgorithmsandDataStructures.pdf)
+
+[[python 기본 교재(한글)]](https://wikidocs.net/book/1)
+
+[[python cheat sheet(영문,2페이지)]](https://perso.limsi.fr/pointal/_media/python:cours:mementopython3-english.pdf)
+
+[[python cheat sheet(영문,26페이지)]](https://github.com/ehmatthes/pcc/releases/download/v1.0.0/beginners_python_cheat_sheet_pcc_all.pdf)
+
+[[데이터 분석 cheat sheet 모음]](https://www.datacamp.com/community/data-science-cheatsheets)
