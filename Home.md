@@ -1,5 +1,7 @@
 Welcome to the greatsong2018 wiki!
 
+[[python 배포판 Anaconda 다운로드]](https://www.anaconda.com/download/)
+
 [[python 인터랙티브 교재(영문)]](http://interactivepython.org/runestone/static/pythonds/index.html)
 
 [[python 기본 교재(영문)]](https://www.cs.auckland.ac.nz/courses/compsci105s1c/resources/ProblemSolvingwithAlgorithmsandDataStructures.pdf)
