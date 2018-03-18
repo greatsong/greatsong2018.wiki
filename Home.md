@@ -2,6 +2,9 @@ Welcome to the greatsong2018 wiki!
 
 [[신청곡 받습니다!]](https://goo.gl/Xyabw5)
 
+***
+### 자기주도적 학습을 위한 자료 안내
+
 [[python 배포판 Anaconda 다운로드]](https://www.anaconda.com/download/)
 
 [[python 인터랙티브 교재(영문)]](http://interactivepython.org/runestone/static/pythonds/index.html)
