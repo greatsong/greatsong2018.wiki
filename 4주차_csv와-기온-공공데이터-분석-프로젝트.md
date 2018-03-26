@@ -14,26 +14,26 @@
 
 ![좌 유튜브 / 우 주피터 노트북(blank)](https://github.com/greatsong/greatsong2018/blob/master/blank_monitor.png)
 
-::::: 유튜브 수업 영상 ::::: 
+### A. 유튜브 수업 영상
 1. [ One.PS Lesson 1) for 반복문(10:23) ](https://youtu.be/1JziWxciKJg)
 
 1. [ Unit 4. csv part 1. csv와 import 개요(6:58) ](https://youtu.be/YYqLB4yxsmo)
 
 1. [ Unit 4. csv part 2. csv 데이터 다루기(16:19) ](https://youtu.be/3ch6CchUZ0M)
 
-:::::: 오늘의 데이터 :::::: <br>
+### B. 오늘의 데이터
 [기상자료개발포털(기온 공공데이터) 제공 : 1907년 10월 1일부터 어제까지의 서울 기온 데이터](https://data.kma.go.kr/stcs/grnd/grndTaList.do?pgmNo=70)
 
 ***
-::::: 수업 중 프로젝트 ::::: 
+### C. 오늘의 연습 프로젝트
 > 서울이 가장 더웠던 날, 언제쯤이었을까요? 그리고, 몇 도까지 올라갔을까요?
 * 현재상태 : 1907년 10월 1일부터의 기온 데이터가 'temp.csv' 파일에 저장이 되어 있음.
 * 목표상태 : '서울이 가장 더웠던 날은 0000-00-00, 00.0도 였습니다'라는 결과를 알려줄 것.
 
 ***
-> 이 프로젝트를 응용해서 나만의 프로젝트를 만들어보세요!^^
+> 이 프로젝트를 응용해서 나만의 프로젝트를 창조해보세요!^^
 
-
+### D. 나눔
 [[4주차 수업 Reflection(필수)]](https://drive.google.com/open?id=1WA1YmJBcSjrNJ_yqo5j3GWRh-2IhYQe1cMeCvJlSd9A)<br>
 
 [[개인 프로젝트 제출 양식(선택)]](https://goo.gl/forms/pVLa4UvNITeWu8eN2)
