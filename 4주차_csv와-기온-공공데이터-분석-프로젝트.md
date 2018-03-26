@@ -1,17 +1,18 @@
-### [4주차 진단평가(출첵하는 동안 풀어보세요!)](https://drive.google.com/open?id=1KBrpb7SCwddIpekYJ4rBLfezq7F6uwoisR6TcfiUQwY)
+### [4주차 진단평가](https://drive.google.com/open?id=1KBrpb7SCwddIpekYJ4rBLfezq7F6uwoisR6TcfiUQwY)
+> 출첵하는 동안 풀어보세요!
 
 [학습목표]<br>
 1. csv 형태의 데이터를 자유롭게 다룰 수 있다.<br>
 2. 기온 공공데이터를 살펴보며 궁금한 질문을 스스로 해결할 수 있다.<br><br>
 
 [[ 수업자료 다운로드 - 정제된 데이터 및 blank 처리된 ipynb 파일 ]](https://drive.google.com/open?id=1AdfbqnneDfRWkuCkKS3QS4W6Wqr38Uez)
+> 다운로드 폴더에 다운받아서 압축을 풀어주세요!
 
 ***
 ::::: 수업 중 모니터 세팅 요령 ::::: 
 ![좌 유튜브 / 우 주피터 노트북(blank)](https://github.com/greatsong/greatsong2018/blob/master/blank_monitor.png)
 
 ::::: 유튜브 수업 영상 ::::: 
-
 1. [ One.PS Lesson 1) for 반복문(10:23) ](https://youtu.be/1JziWxciKJg)
 
 1. [ Unit 4. csv part 1. csv와 import 개요(6:58) ](https://youtu.be/YYqLB4yxsmo)
@@ -32,6 +33,7 @@
 
 
 [[4주차 수업 Reflection(필수)]](https://drive.google.com/open?id=1WA1YmJBcSjrNJ_yqo5j3GWRh-2IhYQe1cMeCvJlSd9A)<br>
+
 [[개인 프로젝트 제출 양식(선택)]](https://goo.gl/forms/pVLa4UvNITeWu8eN2)
 
 [[신청곡 받습니다!]](https://goo.gl/Xyabw5)
