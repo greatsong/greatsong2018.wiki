@@ -1,11 +1,11 @@
+### [4주차 진단평가(출첵하는 동안 풀어보세요!)](https://docs.google.com/forms/d/e/1FAIpQLSf7hmvbVKszGtiob7aTD3DyIPKiHnAlFIC9lFdD8_ZMO11YIQ/viewform?usp=sf_link)
+
 [학습목표]<br>
 1. csv 형태의 데이터를 자유롭게 다룰 수 있다.<br>
 2. 기온 공공데이터를 살펴보며 궁금한 질문을 스스로 해결할 수 있다.<br><br>
 
 [오늘의 데이터]<br>
 [[ 기상자료개발포털(기온 공공데이터) ]](https://data.kma.go.kr/stcs/grnd/grndTaList.do?pgmNo=70)
-
-### [4주차 진단평가(출첵하는 동안 풀어보세요!)](https://docs.google.com/forms/d/e/1FAIpQLSf7hmvbVKszGtiob7aTD3DyIPKiHnAlFIC9lFdD8_ZMO11YIQ/viewform?usp=sf_link)
 
 
 ***
