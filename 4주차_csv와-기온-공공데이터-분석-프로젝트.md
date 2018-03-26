@@ -4,8 +4,7 @@
 1. csv 형태의 데이터를 자유롭게 다룰 수 있다.<br>
 2. 기온 공공데이터를 살펴보며 궁금한 질문을 스스로 해결할 수 있다.<br><br>
 
-:::::: 수업자료 다운로드 :::::: <br>
-[정제된 데이터 및 blank 처리된 ipynb 파일](https://drive.google.com/open?id=1AdfbqnneDfRWkuCkKS3QS4W6Wqr38Uez)
+[수업자료 다운로드 - 정제된 데이터 및 blank 처리된 ipynb 파일](https://drive.google.com/open?id=1AdfbqnneDfRWkuCkKS3QS4W6Wqr38Uez)
 
 ***
 ::::: 수업 중 모니터 세팅 요령 ::::: 
@@ -13,11 +12,11 @@
 
 ::::: 유튜브 수업 영상 ::::: 
 
-[One.PS Lesson 1) for 반복문](https://youtu.be/1JziWxciKJg)
+1. [One.PS Lesson 1) for 반복문](https://youtu.be/1JziWxciKJg)
 
-[unit 4. csv part 1. csv와 import 개요](https://youtu.be/YYqLB4yxsmo)
+1. [unit 4. csv part 1. csv와 import 개요](https://youtu.be/YYqLB4yxsmo)
 
-[unit 4. csv part 2. csv 데이터 다루기](https://youtu.be/3ch6CchUZ0M)
+1. [unit 4. csv part 2. csv 데이터 다루기](https://youtu.be/3ch6CchUZ0M)
 
 :::::: 오늘의 데이터 :::::: <br>
 [기상자료개발포털(기온 공공데이터) 제공 : 1907년 10월 1일부터 어제까지의 서울 기온 데이터](https://data.kma.go.kr/stcs/grnd/grndTaList.do?pgmNo=70)
