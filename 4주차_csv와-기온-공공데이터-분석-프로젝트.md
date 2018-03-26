@@ -1,15 +1,16 @@
 ### [4주차 진단평가(출첵하는 동안 풀어보세요!)](https://drive.google.com/open?id=1KBrpb7SCwddIpekYJ4rBLfezq7F6uwoisR6TcfiUQwY)
 
+
+:::::: 수업자료 다운로드 :::::: <br>
+[정제된 데이터 및 blank 처리된 ipynb 파일](https://drive.google.com/open?id=1AdfbqnneDfRWkuCkKS3QS4W6Wqr38Uez)
+
 [학습목표]<br>
 1. csv 형태의 데이터를 자유롭게 다룰 수 있다.<br>
 2. 기온 공공데이터를 살펴보며 궁금한 질문을 스스로 해결할 수 있다.<br><br>
 
-[오늘의 데이터]<br>
-[기상자료개발포털(기온 공공데이터) 제공 : 1907년 10월 1일부터 어제까지의 서울 기온 데이터](https://data.kma.go.kr/stcs/grnd/grndTaList.do?pgmNo=70)
-
 ***
 ::::: 수업 중 모니터 세팅 요령 ::::: 
-![좌 크롬(깃헙 or 유튜브) / 우 주피터 노트북](https://github.com/greatsong/greatsong2018/blob/master/monitor_setting.png)
+![좌 유튜브 / 우 주피터 노트북(blank)](https://github.com/greatsong/greatsong2018/blob/master/monitor_setting.png)
 
 ::::: 유튜브 수업 영상 ::::: 
 
@@ -19,7 +20,8 @@
 
 [unit 4. csv part 2. csv 데이터 다루기](https://youtu.be/3ch6CchUZ0M)
 
-
+:::::: 오늘의 데이터 :::::: <br>
+[기상자료개발포털(기온 공공데이터) 제공 : 1907년 10월 1일부터 어제까지의 서울 기온 데이터](https://data.kma.go.kr/stcs/grnd/grndTaList.do?pgmNo=70)
 
 ***
 ::::: 수업 중 프로젝트 ::::: 
@@ -29,9 +31,6 @@
 
 ***
 > 이 프로젝트를 응용해서 나만의 프로젝트를 만들어보세요!^^
-
-[수업자료 다운로드]<br>
-[정제된 데이터 및 blank 처리된 ipynb 파일](https://drive.google.com/open?id=1AdfbqnneDfRWkuCkKS3QS4W6Wqr38Uez)
 
 
 [[4주차 수업 Reflection(필수)]](https://drive.google.com/open?id=1WA1YmJBcSjrNJ_yqo5j3GWRh-2IhYQe1cMeCvJlSd9A)<br>
