@@ -15,11 +15,11 @@
 ![좌 유튜브 / 우 주피터 노트북(blank)](https://github.com/greatsong/greatsong2018/blob/master/blank_monitor.png)
 
 ### A. 유튜브 수업 영상
-1. [ One.PS Lesson 1) for 반복문(10:23) ](https://youtu.be/1JziWxciKJg)
+* [ One.PS Lesson 1)*  for 반복문(10:23) ](https://youtu.be/1JziWxciKJg)
 
-1. [ Unit 4. csv part 1. csv와 import 개요(6:58) ](https://youtu.be/YYqLB4yxsmo)
+* [ Unit 4. csv part 1. csv와 import 개요(6:58) ](https://youtu.be/YYqLB4yxsmo)
 
-1. [ Unit 4. csv part 2. csv 데이터 다루기(16:19) ](https://youtu.be/3ch6CchUZ0M)
+* [ Unit 4. csv part 2. csv 데이터 다루기(16:19) ](https://youtu.be/3ch6CchUZ0M)
 
 ### B. 오늘의 데이터
 [기상자료개발포털(기온 공공데이터) 제공 : 1907년 10월 1일부터 어제까지의 서울 기온 데이터](https://data.kma.go.kr/stcs/grnd/grndTaList.do?pgmNo=70)
