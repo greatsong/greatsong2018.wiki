@@ -1,16 +1,15 @@
 ### [4주차 진단평가(출첵하는 동안 풀어보세요!)](https://drive.google.com/open?id=1KBrpb7SCwddIpekYJ4rBLfezq7F6uwoisR6TcfiUQwY)
 
-
-:::::: 수업자료 다운로드 :::::: <br>
-[정제된 데이터 및 blank 처리된 ipynb 파일](https://drive.google.com/open?id=1AdfbqnneDfRWkuCkKS3QS4W6Wqr38Uez)
-
 [학습목표]<br>
 1. csv 형태의 데이터를 자유롭게 다룰 수 있다.<br>
 2. 기온 공공데이터를 살펴보며 궁금한 질문을 스스로 해결할 수 있다.<br><br>
 
+:::::: 수업자료 다운로드 :::::: <br>
+[정제된 데이터 및 blank 처리된 ipynb 파일](https://drive.google.com/open?id=1AdfbqnneDfRWkuCkKS3QS4W6Wqr38Uez)
+
 ***
 ::::: 수업 중 모니터 세팅 요령 ::::: 
-![좌 유튜브 / 우 주피터 노트북(blank)](https://github.com/greatsong/greatsong2018/blob/master/monitor_setting.png)
+![좌 유튜브 / 우 주피터 노트북(blank)](https://github.com/greatsong/greatsong2018/blob/master/blank_monitor.png)
 
 ::::: 유튜브 수업 영상 ::::: 
 
