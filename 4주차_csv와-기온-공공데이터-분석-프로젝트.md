@@ -5,7 +5,7 @@
 2. 기온 공공데이터를 살펴보며 궁금한 질문을 스스로 해결할 수 있다.<br><br>
 
 [오늘의 데이터]<br>
-[[ 기상자료개발포털(기온 공공데이터) ]](https://data.kma.go.kr/stcs/grnd/grndTaList.do?pgmNo=70)
+[기상자료개발포털(기온 공공데이터) 제공 : 1907년 10월 1일부터 어제까지의 서울 기온 데이터](https://data.kma.go.kr/stcs/grnd/grndTaList.do?pgmNo=70)
 
 
 ***
