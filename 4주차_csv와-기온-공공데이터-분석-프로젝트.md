@@ -15,7 +15,7 @@
 ![좌 유튜브 / 우 주피터 노트북(blank)](https://github.com/greatsong/greatsong2018/blob/master/blank_monitor.png)
 
 ### A. 유튜브 수업 영상
-* [ One.PS Lesson 1)*  for 반복문(10:23) ](https://youtu.be/1JziWxciKJg)
+* [ One.PS Lesson 1)  for 반복문(10:23) ](https://youtu.be/1JziWxciKJg)
 
 * [ Unit 4. csv part 1. csv와 import 개요(6:58) ](https://youtu.be/YYqLB4yxsmo)
 
