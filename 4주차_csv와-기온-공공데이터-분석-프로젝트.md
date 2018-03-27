@@ -5,11 +5,11 @@
 1. csv 형태의 데이터를 자유롭게 다룰 수 있다.<br>
 2. 기온 공공데이터를 살펴보며 궁금한 질문을 스스로 해결할 수 있다.<br><br>
 
-[[ 수업자료 다운로드 - 정제된 데이터 및 blank 처리된 ipynb 파일 ]](https://drive.google.com/open?id=1AdfbqnneDfRWkuCkKS3QS4W6Wqr38Uez)
+<b>[[ 수업자료 다운로드 - 정제된 데이터 및 blank 처리된 ipynb 파일 ]](https://drive.google.com/open?id=1AdfbqnneDfRWkuCkKS3QS4W6Wqr38Uez)
 > 다운로드 폴더에 다운받아서 압축을 풀어주세요!
 
 ***
-::::: 수업 중 모니터 세팅 요령 ::::: 
+<b>::::: 수업 중 모니터 세팅 요령 ::::: 
 > 타이핑이 느린 친구들을 위해 중요한 부분만 blank 처리된 파일을 준비했습니다.<br> 화면을 유튜브 반, blank처리된 ipynb 반 이렇게 해보세요 :)
 
 ![좌 유튜브 / 우 주피터 노트북(blank)](https://github.com/greatsong/greatsong2018/blob/master/blank_monitor.png)
