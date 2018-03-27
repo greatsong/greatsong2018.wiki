@@ -1,7 +1,7 @@
-[ [4주차 진단평가] ](https://drive.google.com/open?id=1KBrpb7SCwddIpekYJ4rBLfezq7F6uwoisR6TcfiUQwY)
+<b>[ [4주차 진단평가] ](https://drive.google.com/open?id=1KBrpb7SCwddIpekYJ4rBLfezq7F6uwoisR6TcfiUQwY)
 > 출첵하는 동안 풀어보세요!
 
-[학습목표]<br>
+<b>[학습목표]<br>
 1. csv 형태의 데이터를 자유롭게 다룰 수 있다.<br>
 2. 기온 공공데이터를 살펴보며 궁금한 질문을 스스로 해결할 수 있다.<br><br>
 
