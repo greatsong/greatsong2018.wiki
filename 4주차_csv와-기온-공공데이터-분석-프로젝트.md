@@ -1,4 +1,4 @@
-<b>[ [4주차 진단평가] ](https://drive.google.com/open?id=1p-ZJY_qoeECuI3PIDvJ0WZ5HMuMZGRrSIs2t9PKZnAI)
+<b>[ [4주차 진단평가] ](https://drive.google.com/open?id=1G7cpwP7r8Y9sXJ0EN5Tz9IlJeP6rS3Xc7yK7R57zOxM)
 > 출첵하는 동안 풀어보세요!
 
 <b>[학습목표]<br>
