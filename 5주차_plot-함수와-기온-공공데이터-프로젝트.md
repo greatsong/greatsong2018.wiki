@@ -15,7 +15,7 @@
 
 
 <b>[[ 수업자료 다운로드 - 정제된 데이터 및 blank 처리된 ipynb 파일 ]](https://drive.google.com/open?id=1Qf192D6WDKKG54_2siW4UCk4ABs7_vtS)
-> 다운로드 폴더에 다운받아서 압축을 풀어주세요!
+> 다운로드 폴더에 다운받아주세요!
 
 ***
 > 타이핑이 느린 친구들을 위해 중요한 부분만 blank 처리된 파일을 준비했습니다.<br>
