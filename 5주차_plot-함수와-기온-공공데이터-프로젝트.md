@@ -17,7 +17,7 @@
 ### A. 유튜브 수업 영상
 * [ Unit 5. part 1 - matplotlib 개요(4:48) ](https://www.youtube.com/watch?v=cpPxCD3YY-o)
 
-* [ Unit 5. part 2 - plot 함수 기초 ](https://www.youtube.com/watch?v=KoYaNCzMfxg)
+* [ Unit 5. part 2 - plot 함수 기초(7:21) ](https://www.youtube.com/watch?v=KoYaNCzMfxg)
 
 ### B. 오늘의 데이터
 [기상자료개발포털(기온 공공데이터) 제공 : 1907년 10월 1일부터 어제까지의 서울 기온 데이터](https://data.kma.go.kr/stcs/grnd/grndTaList.do?pgmNo=70)
