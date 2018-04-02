@@ -5,14 +5,6 @@
 1. plot 함수를 사용해 그래프를 표현할 수 있다.<br>
 2. 기온 공공데이터를 살펴보며 궁금한 질문을 스스로 해결할 수 있다.<br><br>
 
-<b>[[ 수업자료 다운로드 - 정제된 데이터 및 blank 처리된 ipynb 파일 ]](https://drive.google.com/open?id=1Qf192D6WDKKG54_2siW4UCk4ABs7_vtS)
-> 다운로드 폴더에 다운받아서 압축을 풀어주세요!
-
-***
-<b>::::: 수업 중 모니터 세팅 요령 ::::: 
-> 타이핑이 느린 친구들을 위해 중요한 부분만 blank 처리된 파일을 준비했습니다.<br>
-![영상을 본 이후 선생님과 함께 실습하겠습니다.](https://github.com/greatsong/greatsong2018/blob/master/unit5_blank.png)
-
 ### A. 유튜브 수업 영상
 * [ Unit 5. part 1 - matplotlib 개요(4:48) ](https://www.youtube.com/watch?v=cpPxCD3YY-o)
 
@@ -20,6 +12,15 @@
 
 ### B. 오늘의 데이터
 [기상자료개발포털(기온 공공데이터) 제공 : 1907년 10월 1일부터 어제까지의 서울 기온 데이터](https://data.kma.go.kr/stcs/grnd/grndTaList.do?pgmNo=70)
+
+
+<b>[[ 수업자료 다운로드 - 정제된 데이터 및 blank 처리된 ipynb 파일 ]](https://drive.google.com/open?id=1Qf192D6WDKKG54_2siW4UCk4ABs7_vtS)
+> 다운로드 폴더에 다운받아서 압축을 풀어주세요!
+
+***
+> 타이핑이 느린 친구들을 위해 중요한 부분만 blank 처리된 파일을 준비했습니다.<br>
+![영상을 본 이후 주피터 노트북에서 열어주세요](https://github.com/greatsong/greatsong2018/blob/master/unit5_blank.png)
+
 
 ***
 ### C. 오늘의 연습 프로젝트
