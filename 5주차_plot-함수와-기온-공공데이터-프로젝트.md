@@ -10,9 +10,8 @@
 
 ***
 <b>::::: 수업 중 모니터 세팅 요령 ::::: 
-> 타이핑이 느린 친구들을 위해 중요한 부분만 blank 처리된 파일을 준비했습니다.<br> 화면을 유튜브 반, blank처리된 ipynb 반 이렇게 해보세요 :)
-
-![좌 유튜브 / 우 주피터 노트북(blank)](https://github.com/greatsong/greatsong2018/blob/master/blank_monitor.png)
+> 타이핑이 느린 친구들을 위해 중요한 부분만 blank 처리된 파일을 준비했습니다.<br>
+![영상을 본 이후 선생님과 함께 실습하겠습니다.](https://github.com/greatsong/greatsong2018/blob/master/unit5_blank.png)
 
 ### A. 유튜브 수업 영상
 * [ Unit 5. part 1 - matplotlib 개요(4:48) ](https://www.youtube.com/watch?v=cpPxCD3YY-o)
