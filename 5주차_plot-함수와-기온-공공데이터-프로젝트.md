@@ -1,11 +1,11 @@
-<b>[ [5주차 진단평가] ](https://drive.google.com/open?id=16JNJMqqmwIqP9-f2o8AVKCkf7PbQrfpoiI9E00ek79I)
+<b>[ [5주차 진단평가] ]([ ])
 > 출첵하는 동안 풀어보세요!
 
 <b>[학습목표]<br>
 1. plot 함수를 사용해 그래프를 표현할 수 있다.<br>
 2. 기온 공공데이터를 살펴보며 궁금한 질문을 스스로 해결할 수 있다.<br><br>
 
-<b>[[ 수업자료 다운로드 - 정제된 데이터 및 blank 처리된 ipynb 파일 ]](https://drive.google.com/open?id=1AdfbqnneDfRWkuCkKS3QS4W6Wqr38Uez)
+<b>[[ 수업자료 다운로드 - 정제된 데이터 및 blank 처리된 ipynb 파일 ]]([  ])
 > 다운로드 폴더에 다운받아서 압축을 풀어주세요!
 
 ***
