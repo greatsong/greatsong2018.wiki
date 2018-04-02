@@ -6,6 +6,7 @@ Welcome to the greatsong2018 wiki!
 2주차. 자기주도적 학습을 위한 자료 안내<br>
 [3주차. 파일입출력과 학급명렬 프로젝트](https://github.com/greatsong/greatsong2018/wiki/3%EC%A3%BC%EC%B0%A8_%ED%8C%8C%EC%9D%BC%EC%9E%85%EC%B6%9C%EB%A0%A5%EA%B3%BC-%ED%95%99%EA%B8%89%EB%AA%85%EB%A0%AC-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)<br>
 [4주차. csv와 기온 공공데이터 프로젝트](https://github.com/greatsong/greatsong2018/wiki/4%EC%A3%BC%EC%B0%A8_csv%EC%99%80-%EA%B8%B0%EC%98%A8-%EA%B3%B5%EA%B3%B5%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B6%84%EC%84%9D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)<br>
+[5주차. 그래프와 기온 공공데이터 프로젝트](https://github.com/greatsong/greatsong2018/wiki/5%EC%A3%BC%EC%B0%A8_plot-%ED%95%A8%EC%88%98%EC%99%80-%EA%B8%B0%EC%98%A8-%EA%B3%B5%EA%B3%B5%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)<br>
 
 
 ***
