@@ -1,4 +1,4 @@
-<b>[ [5주차 진단평가] ]([ ])
+<b>[ [5주차 진단평가] ](https://docs.google.com/forms/d/e/1FAIpQLSf4hK_zbNNI8K-2XPqZFDU1Vr6x4hw7g0VlDgrwcfWS2xxRJg/viewform?usp=sf_link)
 > 출첵하는 동안 풀어보세요!
 
 <b>[학습목표]<br>
