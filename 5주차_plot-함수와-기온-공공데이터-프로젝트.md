@@ -4,6 +4,7 @@
 <b>[학습목표]<br>
 1. plot 함수를 사용해 그래프를 표현할 수 있다.<br>
 2. 기온 공공데이터를 살펴보며 궁금한 질문을 스스로 해결할 수 있다.<br><br>
+***
 
 ### A. 유튜브 수업 영상
 * [ Unit 5. part 1 - matplotlib 개요(4:48) ](https://www.youtube.com/watch?v=cpPxCD3YY-o)
@@ -17,7 +18,6 @@
 <b>[[ 수업자료 다운로드 - 정제된 데이터 및 blank 처리된 ipynb 파일 ]](https://drive.google.com/open?id=1Qf192D6WDKKG54_2siW4UCk4ABs7_vtS)
 > 다운로드 폴더에 다운받아주세요!
 
-***
 > 타이핑이 느린 친구들을 위해 중요한 부분만 blank 처리된 파일을 준비했습니다.<br>
 ![영상을 본 이후 주피터 노트북에서 열어주세요](https://github.com/greatsong/greatsong2018/blob/master/unit5_blank.png)
 
@@ -30,6 +30,7 @@
 
 ***
 > 이 프로젝트를 응용해서 나만의 프로젝트를 창조해보세요!^^
+***
 
 ### D. 나눔
 [[5주차 수업 Reflection(필수)]](https://docs.google.com/forms/d/e/1FAIpQLSepTlXBeD91TkLCcxzBPqv9nEe2L8xsr-aRaJJUquUV1_FQJw/viewform?usp=sf_link)<br>
