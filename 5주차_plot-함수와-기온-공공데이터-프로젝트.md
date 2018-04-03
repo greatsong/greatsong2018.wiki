@@ -1,4 +1,4 @@
-<b>[ [5주차 진단평가] ](https://docs.google.com/forms/d/e/1FAIpQLSf4hK_zbNNI8K-2XPqZFDU1Vr6x4hw7g0VlDgrwcfWS2xxRJg/viewform?usp=sf_link)
+<b>[ [5주차 진단평가(1-2)] ](https://drive.google.com/open?id=1zS3eZh_ucY-Do0vjtmUcFhvk5OQlqmzhffMBSTWMrlY)
 > 출첵하는 동안 풀어보세요!
 
 <b>[학습목표]<br>
@@ -30,7 +30,7 @@
 ***
 
 ### D. 나눔
-[[5주차 수업 Reflection(필수)]](https://docs.google.com/forms/d/e/1FAIpQLSepTlXBeD91TkLCcxzBPqv9nEe2L8xsr-aRaJJUquUV1_FQJw/viewform?usp=sf_link)<br>
+[[5주차 수업 Reflection(필수)]](https://drive.google.com/open?id=1AoOixJJJm7iuPR0f5L3dmVawGGJM70nmufxlj05rCp8)<br>
 
 [[개인 프로젝트 제출 양식(선택)]](https://goo.gl/forms/pVLa4UvNITeWu8eN2)
 
