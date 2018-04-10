@@ -8,7 +8,7 @@ Welcome to the greatsong2018 wiki!
 [4주차. csv와 기온 공공데이터 프로젝트(텍스트)](https://github.com/greatsong/greatsong2018/wiki/4%EC%A3%BC%EC%B0%A8_csv%EC%99%80-%EA%B8%B0%EC%98%A8-%EA%B3%B5%EA%B3%B5%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B6%84%EC%84%9D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)<br>
 [5주차. 그래프와 기온 공공데이터 프로젝트(그래프)](https://github.com/greatsong/greatsong2018/wiki/5%EC%A3%BC%EC%B0%A8_plot-%ED%95%A8%EC%88%98%EC%99%80-%EA%B8%B0%EC%98%A8-%EA%B3%B5%EA%B3%B5%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)<br>
 6주차. 그래프와 기온 공공데이터 프로젝트(응용)<br>
-[7주차. 파이썬 기초 복습하기](https://www.scipy-lectures.org/)<br>
+[7주차. 파이썬 기초 복습하기(PDF p.12~p.22)](https://www.scipy-lectures.org/)<br>
 
 ***
 ### 자기주도적 학습을 위한 자료 안내
