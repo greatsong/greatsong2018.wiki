@@ -11,9 +11,6 @@ Welcome to the greatsong2018 wiki!
 [7주차. 파이썬 기초 복습하기(PDF p.12~p.22)](https://www.scipy-lectures.org/)<br>
 ***
 `
-# 10000 이하의 자연수 중,
-# 3의 배수이면서 5의 배수가 아닌 것은 모두 몇 개인가?
-
 cnt = 0
 a = []
 
