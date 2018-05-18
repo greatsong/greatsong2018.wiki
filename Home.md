@@ -10,9 +10,9 @@ Welcome to the greatsong2018 wiki!
 [6주차. 그래프와 기온 공공데이터 프로젝트(응용)](https://github.com/greatsong/greatsong2018/wiki/6%EC%A3%BC%EC%B0%A8_%EA%B8%B0%EC%98%A8-%EA%B3%B5%EA%B3%B5%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EB%82%98%EB%A7%8C%EC%9D%98-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%A7%8C%EB%93%A4%EA%B8%B0)<br>
 [7주차. 파이썬 기초 복습하기(PDF p.12~p.22)](https://www.scipy-lectures.org/)<br>
 [[ 중간고사 샘플 문제 ]](https://github.com/greatsong/greatsong2018/blob/master/example.py)<br>
-[8주차. 다양한 형태의 데이터 시각화](https://goo.gl/amyxuY)<br>
+[8주차. 다양한 형태의 데이터 시각화(1-4)](https://goo.gl/amyxuY)<br>
 [9주차. 대중교통 데이터 분석 프로젝트](https://github.com/greatsong/greatsong2018/wiki/9%EC%A3%BC%EC%B0%A8_%EB%8C%80%EC%A4%91%EA%B5%90%ED%86%B5-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B6%84%EC%84%9D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)<br>
-
+[10주차. 인구 데이터 분석 프로젝트(1-7)]<br>
 [[ 1학기 프로젝트 계획서(수정 제출 가능, 최종 프로젝트는 5월 마지막주까지 제출) ]](https://goo.gl/forms/JCaQ2Eht4YeEb5tT2)
 ***
 ### 자기주도적 학습을 위한 자료 안내
