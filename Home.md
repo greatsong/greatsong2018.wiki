@@ -11,6 +11,8 @@ Welcome to the greatsong2018 wiki!
 [7주차. 파이썬 기초 복습하기(PDF p.12~p.22)](https://www.scipy-lectures.org/)<br>
 [[ 중간고사 샘플 문제 ]](https://github.com/greatsong/greatsong2018/blob/master/example.py)<br>
 [8주차. 다양한 형태의 데이터 시각화](https://goo.gl/amyxuY)<br>
+[9주차. 대중교통 데이터 분석 프로젝트]<br>
+
 [[ 1학기 프로젝트 계획서(수정 제출 가능, 최종 프로젝트는 5월 마지막주까지 제출) ]](https://goo.gl/forms/JCaQ2Eht4YeEb5tT2)
 ***
 ### 자기주도적 학습을 위한 자료 안내
