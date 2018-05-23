@@ -3,10 +3,10 @@
 ***
 
 ### A. 오늘의 데이터
->>> [행정안전부 제공 읍면동별 연령 공공데이터](http://www.mois.go.kr/frt/sub/a05/ageStat/screen.do)<br>
+[[행정안전부 제공 읍면동별 연령 공공데이터]](http://www.mois.go.kr/frt/sub/a05/ageStat/screen.do)<br>
 
 ### B. 오늘의 프로젝트
->>> [우리 동네와 인구구조가 가장 비슷한 동네는?](https://drive.google.com/open?id=1GinWO8FzOZJDb8Fi7FYA6xdKF2BAoyto)<br>
+[[우리 동네와 인구구조가 가장 비슷한 동네는?]](https://drive.google.com/open?id=1GinWO8FzOZJDb8Fi7FYA6xdKF2BAoyto)<br>
 
 ### C. 나눔
 [[10주차 수업 Reflection(필수)]](https://docs.google.com/forms/d/e/1FAIpQLSftgGPZVGBWqfpo0AGkHQfkId1edpFIsNs3VnbFnpbbr_-7Lg/viewform?usp=sf_link)<br>
