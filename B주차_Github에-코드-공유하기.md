@@ -15,12 +15,12 @@ step 3) 원하는 이름의 repository(저장소)를 만든다. 예) 2018python<
 step 4) 저장소를 만들고나서 생기는 다음과 같은 메세지를 복사해둔다.<br>
 * 계정 이름, repository URL은 자신의 것으로 작성
 
-`echo "# test" >> README.md<br/>
-git init<br/>
-git add README.md<br/>
-git commit -m "first commit"<br/>
-git remote add origin https://github.com/songsong18107/test.git<br/>
-git push -u origin master`
+'''echo "# test" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git remote add origin https://github.com/songsong18107/test.git
+git push -u origin master'''
 
 ### C. Github에 코드 올리기
 step 1) A에서 만들었던 폴더로 이동한다. [Win + R] - [cmd 입력] - [cd pythonproject 입력]<br>
