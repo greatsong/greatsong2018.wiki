@@ -30,7 +30,7 @@ step 2) 다음의 명령을 복사해서 수정한다.<br>
 `git init`<br>
 `git add hello.py`<br>
 `git commit -m "first commit"`<br>
-`git remote add origin [ https://github.com/아이디/레파지토리이름].git`<br>
+`git remote add origin https://github.com/아이디/레파지토리이름.git`<br>
 `git push -u origin master`<br>
 
 step 3 ) 아이디와 비밀번호를 물어보면 가입한 정보를 입력한다.<br>
@@ -48,5 +48,5 @@ step 3) 다음 명령을 작성한다.<br>
 
 ### **** 프로젝트 최종 제출 양식 ****
 [[프로젝트 최종 제출 양식]](https://docs.google.com/forms/d/e/1FAIpQLSe9Km-8Rn0P7Gcd4IUb5cmuFXu2IUk5AAjfm0HwcIpd6vyx5A/viewform?usp=sf_link)<br>
-- 제출 마감일 : 1-7(6/6(수)까지), 1-1,1-2,1-3,1-5,1-6(6/15(금)까지), 1-4(6/21(일)까지)<br>
+- 제출 마감일 : 1-7(6/6(수)까지), 1-1,1-2,1-3,1-5,1-6(6/15(금)까지), 1-4(6/21(목)까지)<br>
 - 제출 마감일이 지나면(제출 기록 기준) 과정 점수에서 감점이 됩니다.
