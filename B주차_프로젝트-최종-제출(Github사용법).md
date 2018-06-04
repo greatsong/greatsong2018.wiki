@@ -23,7 +23,7 @@ step 4) 'cd pythonproject'라고 입력한다.<br>
 step 1) 메모장을 연다.([Win + R] - [notepad 입력])<br>
 step 2) 다음의 명령을 복사해서 수정한다.<br>
 
-`git config --global user.name "자신의이름"`
+`git config --global user.name "자신의이름"`<br>
 `git config --global user.email "자신의이메일주소" `<br>
 <br>
 `echo "print('hello world')" >> hello.py`<br>
