@@ -11,7 +11,7 @@ step 3) Next > Next 하면서 설치한다.<br>
 ### B. Github.com 가입하기
 step 1) 회원가입을 한다. 계정 이름을 잘 생각해서 만든다.<br>
 step 2) 이메일 확인을 한다.<br>
-step 3) 원하는 이름의 repository(저장소)를 만든다. 예) 2018python<br>
+step 3) 원하는 이름의 repository(저장소)를 만든다. 예) python2018<br>
 
 ### C. 코드를 공유할 폴더(디렉토리) 준비하기
 step 1) Windows키 + R키를 누른다.<br>
