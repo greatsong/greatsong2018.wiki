@@ -33,13 +33,14 @@ step 2) 다음의 명령을 복사해서 수정한다.<br>
 `git remote add origin https://github.com/아이디/레파지토리이름.git`<br>
 `git push -u origin master`<br>
 
-step 3 ) 아이디와 비밀번호를 물어보면 가입한 정보를 입력한다.<br>
+step 3 ) 수정한 위의 내용을 cmd창에 복사해서 붙여넣는다.<br>
+step 4 ) 아이디와 비밀번호를 물어보면 가입한 정보를 입력한다.<br>
 <br>
 <br>
 ### [E. Github에 코드와 데이터 올리기](https://youtu.be/7GDucVqS1x4)<br>
 step 1) 윈도우 탐색기에서 C에서 만들었던 폴더로 이동한다.<br>
 step 2) 공유할 코드와 데이터를 해당 폴더에 이동(또는 복사)한다.<br>
-step 3) 다음 명령을 작성한다.<br>
+step 3) cmd창을 열어서 코드가 있는 폴더로 이동한 후 다음 명령을 작성한다.<br>
 
 `git add .`<br>
 `git commit -m "코드버전에대한설명작성"`<br>
