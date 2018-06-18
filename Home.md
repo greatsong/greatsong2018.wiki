@@ -15,6 +15,8 @@ Welcome to the greatsong2018 wiki!
 [10주차. 인구 데이터 분석 프로젝트](https://github.com/greatsong/greatsong2018/wiki/A%EC%A3%BC%EC%B0%A8_%EC%9D%B8%EA%B5%AC-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B6%84%EC%84%9D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)<br>
 [11주차. 최종 프로젝트 제출 안내(Github)](https://github.com/greatsong/greatsong2018/wiki/B%EC%A3%BC%EC%B0%A8_%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B5%9C%EC%A2%85-%EC%A0%9C%EC%B6%9C(Github%EC%82%AC%EC%9A%A9%EB%B2%95)
 )<br>
+[12주차. 프로젝트 회고의 시간](https://goo.gl/zjJ8eg)
+)<br>
 [[ 이런 데이터가 있으면 좋겠어요!! ]](https://docs.google.com/forms/d/e/1FAIpQLSfiwcsFPtH3Fymvclyk4NF0TOUvYNF0BOJ1jhQULmqT6mnwyA/viewform?usp=sf_link)
 
 ***
