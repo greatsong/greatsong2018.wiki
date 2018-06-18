@@ -16,7 +16,7 @@ Welcome to the greatsong2018 wiki!
 [11주차. 최종 프로젝트 제출 안내(Github)](https://github.com/greatsong/greatsong2018/wiki/B%EC%A3%BC%EC%B0%A8_%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B5%9C%EC%A2%85-%EC%A0%9C%EC%B6%9C(Github%EC%82%AC%EC%9A%A9%EB%B2%95)
 )<br>
 [12주차. 프로젝트 회고의 시간](https://goo.gl/zjJ8eg)
-)<br>
+<br>
 [[ 이런 데이터가 있으면 좋겠어요!! ]](https://docs.google.com/forms/d/e/1FAIpQLSfiwcsFPtH3Fymvclyk4NF0TOUvYNF0BOJ1jhQULmqT6mnwyA/viewform?usp=sf_link)
 
 ***
