@@ -3,4 +3,4 @@
 2. 팀 프로젝트 과정에 대해 성찰할 수 있다.<br>
 ***
 
-### [팀 프로젝트 과정 돌아보기](https://goo.gl/zjJ8eg)<br>
+[오늘의 Reflection : 팀 프로젝트 과정 돌아보기](https://goo.gl/zjJ8eg)<br>
