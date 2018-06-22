@@ -19,6 +19,9 @@
 * 현재상태 : 어린왕자 텍스트 파일이 있음
 * 목표상태 : 가장 많이 등장한 단어가 무엇인지 알아보기
 
+> [wordcloud 설치 안내](https://anaconda.org/conda-forge/wordcloud)<br>
+* [Anaconda Prompt] - conda update -n base conda
+
 > 이 프로젝트를 응용해서 나만의 프로젝트를 창조해보세요!^^
 ***
 
