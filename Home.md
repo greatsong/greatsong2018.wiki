@@ -17,7 +17,8 @@ Welcome to the greatsong2018 wiki!
 )<br>
 [12주차. 팀 프로젝트 발표 및 성찰](https://github.com/greatsong/greatsong2018/wiki/C%EC%A3%BC%EC%B0%A8_%ED%8C%80-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B0%9C%ED%91%9C-%EB%B0%8F-%EC%84%B1%EC%B0%B0)
 <br>
-[[ 이런 데이터가 있으면 좋겠어요!! ]](https://docs.google.com/forms/d/e/1FAIpQLSfiwcsFPtH3Fymvclyk4NF0TOUvYNF0BOJ1jhQULmqT6mnwyA/viewform?usp=sf_link)
+[13주차. while 반복문(break, continue), 딕셔너리](https://github.com/greatsong/greatsong2018/wiki/C%EC%A3%BC%EC%B0%A8_%ED%8C%80-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B0%9C%ED%91%9C-%EB%B0%8F-%EC%84%B1%EC%B0%B0)
+<br>
 
 ***
 ### 자기주도적 학습을 위한 자료 안내
