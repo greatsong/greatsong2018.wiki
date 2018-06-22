@@ -11,10 +11,10 @@
 * [ Pythonic Stone VI. Dictionary(3:14) ](https://youtu.be/EmLWivSWxAk)
 
 ### B. 오늘의 데이터
-[어린왕자 텍스트 데이터]()
+[어린왕자 텍스트 데이터](https://drive.google.com/open?id=1aEgH_Eeaa6VK4Fs3NWwirkcRvs2YqZ2y)<br>
 
 ***
-### C. 오늘의 연습 프로젝트
+### C. [오늘의 연습 프로젝트](https://drive.google.com/file/d/1gyv-ThavMf0Rj6BAlQOPpzAV4EobCq5T/view?usp=sharing)<br>
 > 어린왕자 단어 분석 프로젝트
 * 현재상태 : 어린왕자 텍스트 파일이 있음
 * 목표상태 : 가장 많이 등장한 단어가 무엇인지 알아보기
@@ -23,4 +23,4 @@
 ***
 
 ### D. 나눔
-[[5주차 수업 Reflection(필수)]](https://drive.google.com/open?id=1AoOixJJJm7iuPR0f5L3dmVawGGJM70nmufxlj05rCp8)<br>
+[[13주차 수업 Reflection(필수)]](https://goo.gl/forms/iQWi3ohtdXRf7XZq2)<br>
