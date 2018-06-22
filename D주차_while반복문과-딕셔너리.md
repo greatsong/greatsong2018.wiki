@@ -11,7 +11,7 @@
 * [ Pythonic Stone VI. Dictionary(3:14) ](https://youtu.be/EmLWivSWxAk)
 
 ### B. 오늘의 데이터
-[어린왕자 텍스트 데이터](https://drive.google.com/open?id=1aEgH_Eeaa6VK4Fs3NWwirkcRvs2YqZ2y)<br>
+- [어린왕자 텍스트 데이터](https://drive.google.com/open?id=1aEgH_Eeaa6VK4Fs3NWwirkcRvs2YqZ2y)<br>
 
 ***
 ### C. [오늘의 연습 프로젝트](https://drive.google.com/file/d/1gyv-ThavMf0Rj6BAlQOPpzAV4EobCq5T/view?usp=sharing)<br>
