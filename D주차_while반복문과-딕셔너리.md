@@ -8,7 +8,9 @@
 
 * [ Pythonic Stone V. part 2 - break, continue문(3:36) ](https://youtu.be/DUz17pAMUOQ)
 
-* [ Pythonic Stone VI. Dictionary(3:14) ](https://youtu.be/EmLWivSWxAk)
+* [ Pythonic Stone VI. part 1- Dictionary 개념(3:14) ](https://youtu.be/EmLWivSWxAk)
+
+* [ Pythonic Stone VI. part 2- Dictionary 기초(4:19) ](https://youtu.be/aUG7o464rPE)
 
 ### B. 오늘의 데이터
 - [어린왕자 텍스트 데이터](https://drive.google.com/open?id=1aEgH_Eeaa6VK4Fs3NWwirkcRvs2YqZ2y)<br>
@@ -19,8 +21,6 @@
 * 현재상태 : 어린왕자 텍스트 파일이 있음
 * 목표상태 : 가장 많이 등장한 단어가 무엇인지 알아보기
 
-> [wordcloud 설치 안내](https://anaconda.org/conda-forge/wordcloud)<br>
-* [Anaconda Prompt] - conda update -n base conda
 
 > 이 프로젝트를 응용해서 나만의 프로젝트를 창조해보세요!^^
 ***
