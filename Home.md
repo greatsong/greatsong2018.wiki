@@ -18,8 +18,8 @@ Welcome to the greatsong2018 wiki!
 [12주차. 팀 프로젝트 발표 및 성찰](https://github.com/greatsong/greatsong2018/wiki/C%EC%A3%BC%EC%B0%A8_%ED%8C%80-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B0%9C%ED%91%9C-%EB%B0%8F-%EC%84%B1%EC%B0%B0)
 <br>
 [13주차. while 반복문(break, continue), 딕셔너리](https://github.com/greatsong/greatsong2018/wiki/D%EC%A3%BC%EC%B0%A8_while%EB%B0%98%EB%B3%B5%EB%AC%B8%EA%B3%BC-%EB%94%95%EC%85%94%EB%84%88%EB%A6%AC)<br>
-[[ 기말고사 샘플 문제1 - while ]](https://github.com/greatsong/greatsong2018/blob/master/fibonacci_project_euler_2.py)<br>
-[[ 기말고사 샘플 문제2 -2D list ]](https://github.com/greatsong/greatsong2018/blob/master/2d_list.py)<br>
+[[ 기말고사 샘플 문제1 - 2D list ]](https://github.com/greatsong/greatsong2018/blob/master/2d_list.py)<br>
+[[ 기말고사 샘플 문제2 - while ]](https://github.com/greatsong/greatsong2018/blob/master/fibonacci_project_euler_2.py)<br>
 <br>
 
 ***
