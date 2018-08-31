@@ -1,6 +1,6 @@
 Welcome to the greatsong2018 wiki!
-
-[ 2학기 과학 시뮬레이션 프로젝트 제출 양식 ](https://goo.gl/forms/QcofbNXJotm1gfLg2)<br>
+[ [ glowscript offline version download link(github) ] ](https://github.com/BruceSherwood/glowscript)<br>
+[ [ 2학기 과학 시뮬레이션 프로젝트 제출 양식 ] ](https://goo.gl/forms/QcofbNXJotm1gfLg2)<br>
 
 
 ***
