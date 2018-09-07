@@ -3,11 +3,10 @@ Welcome to the greatsong2018 wiki!<br>
 > "What I cannot create, I do not understand" - Richard Phillips Feynman
 
 [ [ 2학기 과학 시뮬레이션 프로젝트 안내문(PDF) ] ](https://github.com/greatsong/greatsong2018/blob/master/2018_2%ED%95%99%EA%B8%B0_%EC%88%98%ED%96%89%ED%8F%89%EA%B0%80%EC%95%88%EB%82%B4.pdf)<br>
-
-[ [ 2학기 과학 시뮬레이션 프로젝트 제출 양식 ] ](https://goo.gl/forms/QcofbNXJotm1gfLg2)<br>
 [ [ glowscript offline version download link(github) ] ](https://github.com/BruceSherwood/glowscript)<br>
 
 ***
+[ [ 2학기 과학 시뮬레이션 프로젝트 제출 양식 ] ](https://goo.gl/forms/QcofbNXJotm1gfLg2)<br>
 
 <b>기본 최고 점수 37점</b><br>
 <b>코드 주석 추가 1점</b><br>
