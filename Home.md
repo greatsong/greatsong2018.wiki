@@ -1,6 +1,6 @@
 Welcome to the greatsong2018 wiki!<br>
-<img src="https://i.pinimg.com/originals/8e/16/ea/8e16eab4915093b6af1ce0e411a535e0.jpg" width="422" height="508">
 > What I cannot create, I do not understand - Richard Phillips Feynman
+<img src="https://i.pinimg.com/originals/8e/16/ea/8e16eab4915093b6af1ce0e411a535e0.jpg" width="422" height="508">
 
 
 [ [ glowscript offline version download link(github) ] ](https://github.com/BruceSherwood/glowscript)<br>
