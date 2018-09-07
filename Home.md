@@ -7,6 +7,7 @@ Welcome to the greatsong2018 wiki!<br>
 [ [ 2학기 과학 시뮬레이션 팀 프로젝트 자기 평가(1-7) ] ](https://goo.gl/forms/E1JlznDYbFyZTZiJ3)<br>
 <b>기본 최고 점수 37점</b><br>
 <b>코드 주석 추가 1점</b><br>
+<b>자기평가 추가 1점</b><br>
 <i>+1 : Best Assist</i><br>
 <i>+1 : Best Project</i><br>
 ***
