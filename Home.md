@@ -1,7 +1,5 @@
 Welcome to the greatsong2018 wiki!<br>
 > "What I cannot create, I do not understand" - Richard Phillips Feynman
-<img src="https://i.pinimg.com/originals/8e/16/ea/8e16eab4915093b6af1ce0e411a535e0.jpg" width="422" height="508">
-
 
 [ [ glowscript offline version download link(github) ] ](https://github.com/BruceSherwood/glowscript)<br>
 [ [ 2학기 과학 시뮬레이션 프로젝트 안내문(PDF) ] ](https://github.com/greatsong/greatsong2018/blob/master/2018_2%ED%95%99%EA%B8%B0_%EC%88%98%ED%96%89%ED%8F%89%EA%B0%80%EC%95%88%EB%82%B4.pdf)<br>
