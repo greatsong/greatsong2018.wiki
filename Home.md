@@ -7,6 +7,8 @@ Welcome to the greatsong2018 wiki!<br>
 
 ***
 [ [ 2학기 과학 시뮬레이션 프로젝트 제출 양식 ] ](https://goo.gl/forms/QcofbNXJotm1gfLg2)<br>
+[ [ 2학기 과학 시뮬레이션 팀 프로젝트 자기 평가(1-6) ] ](https://goo.gl/forms/ESp5T3wl1tAUmmgl2)<br>
+
 <b>기본 최고 점수 37점</b><br>
 <b>코드 주석 추가 1점</b><br>
 <b>자기평가 추가 1점</b><br>
@@ -54,7 +56,6 @@ Welcome to the greatsong2018 wiki!<br>
 
 [[python cheat sheet(영문PDF,26페이지)]](https://github.com/ehmatthes/pcc/releases/download/v1.0.0/beginners_python_cheat_sheet_pcc_all.pdf)
 
-[ [ 2학기 과학 시뮬레이션 팀 프로젝트 자기 평가(1-6) ] ](https://goo.gl/forms/ESp5T3wl1tAUmmgl2)<br>
 
 
 [[데이터 분석 cheat sheet 모음(영문Web)]](https://www.datacamp.com/community/data-science-cheatsheets)
