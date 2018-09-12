@@ -7,7 +7,7 @@ Welcome to the greatsong2018 wiki!<br>
 
 ***
 [ [ 2학기 과학 시뮬레이션 프로젝트 제출 양식 ] ](https://goo.gl/forms/QcofbNXJotm1gfLg2)<br>
-[ [ 2학기 과학 시뮬레이션 팀 프로젝트 자기 평가(1-6) ] ](https://goo.gl/forms/ESp5T3wl1tAUmmgl2)<br>
+[ [ 2학기 과학 시뮬레이션 팀 프로젝트 자기 평가(1-5) ] ](https://goo.gl/forms/KCMkcnyTA33OIGd92)<br>
 
 <b>기본 최고 점수 37점</b><br>
 <b>코드 주석 추가 1점</b><br>
