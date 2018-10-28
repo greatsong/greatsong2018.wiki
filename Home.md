@@ -4,7 +4,7 @@ Welcome to the greatsong2018 wiki!<br>
 
 [ [ 에라토스테네스의 체 코드 제출 양식 ] ](https://goo.gl/forms/av5qlxy6JDToaPY52)<br>
 
-[ [ 코드 제출을 위한 웹 서비스 ] ](https://colorscripter.com)<br>
+[ [ 코드 제출을 위한 웹 서비스 안내(colorscripter) ] ]<br>
 https://colorscripter.com/ - 공유하기 - 업로드 - 링크 복붙
 
 ***
