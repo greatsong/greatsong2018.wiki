@@ -1,4 +1,4 @@
-<b>[ [5주차 진단평가(1-5)] ](https://drive.google.com/open?id=1CGlEVvKDemLqykPbJIKJ3xsee96d856a_DnSCXvLjeQ)
+<b>[ [5주차 진단평가(1-1)] ](https://forms.gle/QwAcSj17hqCxNxGM6)
 > 출첵하는 동안 풀어보세요!
 
 <b>[학습목표]<br>
